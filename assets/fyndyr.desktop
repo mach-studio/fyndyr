@@ -1,0 +1,14 @@
+[Desktop Entry]
+Version=1.0
+Type=Application
+Name=Fyndyr
+GenericName=File Manager
+Comment=A file manager in the style of the macOS Finder
+Exec=fyndyr -- %F
+TryExec=fyndyr
+Icon=fyndyr
+Terminal=false
+MimeType=inode/directory;
+Categories=System;FileTools;FileManager;
+StartupWMClass=fyndyr
+Keywords=files;folders;finder;sftp;browser;

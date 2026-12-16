@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs>
+   <filter id="flowerShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="6" />
+      <feOffset dx="2" dy="8" result="offsetblur" />
+      <feComponentTransfer>
+         <feFuncA type="linear" slope="0.4" />
+      </feComponentTransfer>
+      <feMerge>
+         <feMergeNode />
+         <feMergeNode in="SourceGraphic" />
+      </feMerge>
+   </filter>
+</defs>
+
+<!-- Let the flower stand on its own -->
+<g filter="url(#flowerShadow)">
+   <rect x="206" y="97" width="100" height="150" rx="50" fill="purple" fill-opacity="80%" transform="rotate(300 256 256)"/>
+   <rect x="206" y="97" width="100" height="150" rx="50" fill="blue" fill-opacity="80%" transform="rotate(240 256 256)"/>
+   <rect x="206" y="97" width="100" height="150" rx="50" fill="green" fill-opacity="80%" transform="rotate(180 256 256)"/>
+   <rect x="206" y="97" width="100" height="150" rx="50" fill="yellow" fill-opacity="80%" transform="rotate(120 256 256)"/>
+   <rect x="206" y="97" width="100" height="150" rx="50" fill="orange" fill-opacity="80%" transform="rotate(60 256 256)"/>
+   <rect x="206" y="97" width="100" height="150" rx="50" fill="red" fill-opacity="80%" />
+   <circle cx="256" cy="256" r="25" fill="#ffffff" />
+</g>
+
+</svg>

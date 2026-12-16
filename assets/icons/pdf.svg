@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs>
+   <linearGradient id="body" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#870f0f" />
+      <stop offset="100%" stop-color="#c81414" />
+   </linearGradient>
+   <filter id="bodyShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feGaussianBlur stdDeviation="9" />
+   </filter>
+   <filter id="logoShadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="6" />
+      <feOffset dx="2" dy="8" />
+      <feComponentTransfer>
+         <feFuncA type="linear" slope="0.4" />
+      </feComponentTransfer>
+      <feMerge>
+         <feMergeNode />
+         <feMergeNode in="SourceGraphic" />
+      </feMerge>
+   </filter>
+</defs>
+
+<rect x="40" y="60" width="432" height="432" rx="120" fill="#000000" opacity=".45" filter="url(#bodyShadow)" />
+<rect x="40" y="40" width="432" height="432" rx="120" fill="url(#body)" />
+
+<g filter="url(#logoShadow)">
+   <!-- M Top point (peak). Change the Y to move the whole mark up/down. -->
+   <!-- C Right side of the upper curve. 
+        1st control: pulls the curve outward
+        2nd control + end: where it meets the crossbar area -->
+   <!-- C Right lower curve / outer side.
+        The 180,392 point is the bottom-most extent on this side. -->
+   <!-- Crossbar from right to center.
+        256,322 is the middle of the crossbar (change Y to raise/lower the bar). -->
+   <!-- Crossbar from center to left, then left outer side. -->
+   <!-- Left lower curve. Mirror of the right side. -->
+   <!-- Left upper curve back to the peak. -->
+   <path d="
+      M256,110
+      C281,110 277,195 247,270
+      C217,345 180,392 159,376
+      C138,360 180,322 256,322
+      C332,322 374,360 353,376
+      C332,392 295,345 265,270
+      C235,195 231,110 256,110
+      Z " fill="none" stroke="white" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+
+</svg>

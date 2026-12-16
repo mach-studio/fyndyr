@@ -1,0 +1,224 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<defs>
+   <linearGradient id="pcbBody" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#454a5c"/>
+      <stop offset="18%" stop-color="#323644"/>
+      <stop offset="82%" stop-color="#262933"/>
+      <stop offset="100%" stop-color="#1a1c26"/>
+   </linearGradient>
+   <linearGradient id="plateGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#5a6074"/>
+      <stop offset="50%" stop-color="#474c5e"/>
+      <stop offset="100%" stop-color="#3a3e4e"/>
+   </linearGradient>
+   <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f8d15a"/>
+      <stop offset="55%" stop-color="#e8b028"/>
+      <stop offset="100%" stop-color="#c08810"/>
+   </linearGradient>
+   <linearGradient id="silverPad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e0e4f0"/>
+      <stop offset="100%" stop-color="#a8aec0"/>
+   </linearGradient>
+   <g id="padGrid" fill="#a8aec0" opacity="0.9">
+      <rect  x="0" y="0" width="10" height="10" rx="2"/>
+      <rect x="15" y="0" width="10" height="10" rx="2"/>
+      <rect x="30" y="0" width="10" height="10" rx="2"/>
+      <rect x="45" y="0" width="10" height="10" rx="2"/>
+      <rect x="60" y="0" width="10" height="10" rx="2"/>
+      <rect x="75" y="0" width="10" height="10" rx="2"/>
+      <rect x="0" y="15" width="10" height="10" rx="2"/>
+      <rect x="15" y="15" width="10" height="10" rx="2"/>
+      <rect x="30" y="15" width="10" height="10" rx="2"/>
+      <rect x="45" y="15" width="10" height="10" rx="2"/>
+      <rect x="60" y="15" width="10" height="10" rx="2"/>
+      <rect x="75" y="15" width="10" height="10" rx="2"/>
+   </g>
+   <filter id="driveShadow" x="-12%" y="-12%" width="124%" height="380%">
+      <feDropShadow dx="0" dy="15" stdDeviation="20" flood-color="#0a0c12" flood-opacity="0.7" />
+   </filter>
+   <mask id="cutoutMask">
+      <!-- Keep everything visible by default -->
+      <rect x="0" y="0" width="1024" height="408" fill="#ffffff" />
+      <!-- Punch a see-through semi-circle through the gold ring -->
+      <path d="M 38 132.9 A 29.1 29.1 0 0 1 38 191.1 Z" fill="#000000" />
+  </mask>
+</defs>
+
+<!-- Tilt the stick for a better fit -->
+<g transform="translate(0, 450) rotate(-30)">
+   <g filter="url(#driveShadow)">
+      <g mask="url(#cutoutMask)">
+         <!-- Connector bodies -->
+         <rect x="880" y="64" width="105" height="124" rx="10" fill="url(#pcbBody)"/>
+         <rect x="880" y="205" width="105" height="42" rx="10" fill="url(#pcbBody)"/>
+
+         <!-- Main body and highlight -->
+         <rect x="40" y="40" width="888" height="244" rx="28" fill="url(#pcbBody)"/>
+         <rect x="40" y="42" width="888" height="244" rx="28" fill="none" stroke="#5a6070" stroke-width="3" stroke-opacity="0.6" />
+
+         <path d="
+            M40,121
+            A41,41 0 0 1 40,203
+            V191.1
+            A29.1,29.1 0 0 0 40,132.9
+            Z" fill="url(#goldGrad)" stroke="#a87308" stroke-width="1" />
+      </g>
+   </g>
+   <g fill="url(#goldGrad)">
+      <rect x="948" y="73" width="32" height="7" rx="3" />
+      <rect x="948" y="84" width="32" height="7" rx="3" />
+      <rect x="948" y="95" width="32" height="7" rx="3" />
+      <rect x="948" y="106" width="32" height="7" rx="3" />
+      <rect x="948" y="117" width="32" height="7" rx="3" />
+      <rect x="948" y="128" width="32" height="7" rx="3" />
+      <rect x="948" y="139" width="32" height="7" rx="3" />
+      <rect x="948" y="150" width="32" height="7" rx="3" />
+      <rect x="948" y="161" width="32" height="7" rx="3" />
+      <rect x="948" y="172" width="32" height="7" rx="3" />
+   </g>
+
+   <g fill="url(#goldGrad)">
+      <rect x="948" y="211" width="32" height="7" rx="3" />
+      <rect x="948" y="222" width="32" height="7" rx="3" />
+      <rect x="948" y="233" width="32" height="7" rx="3" />
+   </g>
+
+   <circle cx="72" cy="72" r="12" fill="#14161e" />
+   <circle cx="72" cy="72" r="11.5" fill="url(#silverPad)" stroke="#e4e7f0" stroke-width="0.6" />
+
+   <circle cx="896" cy="248" r="12" fill="#14161e" />
+   <circle cx="896" cy="248" r="11.5" fill="url(#silverPad)" stroke="#e4e7f0" stroke-width="0.6" />
+
+   <use href="#padGrid" x="200" y="60" />
+   <use href="#padGrid" x="320" y="60" />
+   <use href="#padGrid" x="440" y="60" />
+   <use href="#padGrid" x="560" y="60" />
+   <use href="#padGrid" x="680" y="60" />
+
+   <use href="#padGrid" x="200" y="236" />
+   <use href="#padGrid" x="320" y="236" />
+   <use href="#padGrid" x="440" y="236" />
+   <use href="#padGrid" x="560" y="236" />
+   <use href="#padGrid" x="680" y="236" />
+
+   <use href="#padGrid" transform="translate(140, 178) rotate(90)" />
+   <use href="#padGrid" transform="translate(846, 60) rotate(90)" />
+
+   <g fill="#191b24" stroke="#393d4f" stroke-width="0.8">
+      <rect x="192" y="100" width="100" height="120" rx="2" />
+      <rect x="312" y="100" width="100" height="120" rx="2" />
+      <rect x="432" y="100" width="100" height="120" rx="2" />
+      <rect x="552" y="100" width="100" height="120" rx="2" />
+      <rect x="672" y="100" width="100" height="120" rx="2" />
+   </g>
+
+   <rect x="210" y="113" width="543" height="93" rx="2" fill="#11131a" opacity="0.75" />
+   <rect x="210" y="113" width="543" height="93" rx="2" fill="url(#plateGrad)" stroke="#232633" stroke-width="1" />
+
+   <!-- "NVMe M.2" path geometry for Iced/Rust SVG compatibility -->
+   <rect x="210" y="113" width="543" height="93" rx="2" fill="url(#plateGrad)" stroke="#232633" stroke-width="1" />
+
+   <!-- "NVMe M.2" scaled ~20% larger and centered in the rect -->
+   <g fill="#e6eaf5" fill-opacity="0.88" transform="translate(481.5, 159.5) scale(1.7) translate(-466.5, -159.5)">
+      <!-- N -->
+      <path d="
+         M 326,177
+         V 142
+         H 335
+         L 352,165
+         V 142
+         H 360
+         V 177
+         H 351
+         L 334,154
+         V 177
+         Z" />
+
+      <!-- V -->
+      <path d="
+         M 369,142
+         H 378
+         L 387.5,167
+         L 397,142
+         H 406
+         L 392,177
+         H 383
+         Z" />
+
+      <!-- M -->
+      <path d="
+         M 415,177
+         V 142
+         H 426
+         L 436,161
+         L 446,142
+         H 457
+         V 177
+         H 449
+         V 154
+         L 438.5,173
+         H 433.5
+         L 423,154
+         V 177
+         Z" />
+
+      <!-- e -->
+      <path d="
+         M 483,166
+         H 471
+         C 471.6,170.2 474.3,172.2 478.2,172.2
+         C 480.8,172.2 482.8,171.3 484.4,169.8
+         L 488.5,174.2
+         C 486,176.6 482.2,177.8 477.7,177.8
+         C 469.6,177.8 464.2,172.5 464.2,164.5
+         C 464.2,156.4 469.5,151.2 477,151.2
+         C 484.8,151.2 489.5,156.6 489.5,164.5
+         C 489.5,165.2 489.4,165.9 489.3,166.6
+         Z
+         M 471.2,161.6
+         H 482.4
+         C 481.9,158 479.8,156.2 476.9,156.2
+         C 473.8,156.2 471.8,158.1 471.2,161.6
+         Z" />
+
+      <!-- M (second M) -->
+      <path d="
+         M 514,177
+         V 142
+         H 525
+         L 535,161
+         L 545,142
+         H 556
+         V 177
+         H 548
+         V 154
+         L 537.5,173
+         H 532.5
+         L 522,154
+         V 177
+         Z" />
+
+      <!-- . (period) -->
+      <circle cx="569" cy="172.5" r="4.5" />
+
+      <!-- 2 -->
+      <path d="
+         M 580,177
+         V 171.5
+         L 593.5,159.2
+         C 596.8,156.1 598.4,154.1 598.4,151.6
+         C 598.4,149.1 596.5,147.6 593.5,147.6
+         C 590.8,147.6 588.8,149 587,151.6
+         L 581.2,147.6
+         C 584.1,143.4 588.5,141.4 594.2,141.4
+         C 601.5,141.4 606.6,145.4 606.6,151.2
+         C 606.6,155.3 604.2,158.5 599.2,163
+         L 591.2,170.4
+         H 607.2
+         V 177
+         Z" />
+   </g>
+</g>
+
+</svg>

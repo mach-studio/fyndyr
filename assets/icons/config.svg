@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs>
+   <linearGradient id="body" x1="0%" y1="100%" x2="0%" y2="0%">
+      <stop offset="0%" stop-color="#7a7a7a" />
+      <stop offset="100%" stop-color="#969696" />
+   </linearGradient>
+   <linearGradient id="outerGearGrad" x1="100%" y1="100%">
+      <stop offset="0%" stop-color="#d7d7d7" />
+      <stop offset="100%" stop-color="#ebebeb" />
+   </linearGradient>
+   <linearGradient id="innerGearGrad" x1="100%" y1="100%">
+      <stop offset="0%" stop-color="#aaaaaa" />
+      <stop offset="100%" stop-color="#afafaf" />
+   </linearGradient>
+   <filter id="bodyShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feGaussianBlur stdDeviation="9" />
+   </filter>
+   <filter id="gearShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="6" />
+      <feOffset dx="2" dy="8" result="offsetblur" />
+      <feComponentTransfer>
+         <feFuncA type="linear" slope="0.4" />
+      </feComponentTransfer>
+      <feMerge>
+         <feMergeNode />
+         <feMergeNode in="SourceGraphic" />
+      </feMerge>
+   </filter>
+</defs>
+
+<!-- Icon body -->
+<rect x="40" y="60" width="432" height="432" rx="120" fill="#000000" opacity=".45" filter="url(#bodyShadow)" />
+<rect x="40" y="40" width="432" height="432" rx="120" fill="url(#body)" />
+
+<!-- Inner smaller gear -->
+<g transform="translate(256, 256)" filter="url(#gearShadow)">
+   <rect x="-5" y="-100" width="10" height="24" rx="5" fill="url(#innerGearGrad)" />
+   <rect x="-5" y="-100" width="10" height="24" rx="5" fill="url(#innerGearGrad)" transform="rotate(12)" />
+   <rect x="-5" y="-100" width="10" height="24" rx="5" fill="url(#innerGearGrad)" transform="rotate(24)" />
+   <rect x="-5" y="-100" width="10" height="24" rx="5" fill="url(#innerGearGrad)" transform="rotate(36)" />
+   <rect x="-5" y="-100" width="10" height="24" rx="5" fill="url(#innerGearGrad)" transform="rotate(48)" />
+   <rect x="-5" y="-100" width="10" height="24" rx="5" fill="url(#innerGearGrad)" transform="rotate(60)" />
+   <rect x="-5" y="-100" width="10" height="24" rx="5" fill="url(#innerGearGrad)" transform="rotate(72)" />
+   <rect x="-5" y="-100" width="10" height="24" rx="5" fill="url(#innerGearGrad)" transform="rotate(84)" />
+   <rect x="-5" y="-100" width="10" height="24" rx="5" fill="url(#innerGearGrad)" transform="rotate(96)" />
+   <rect x="-5" y="-100" width="10" height="24" rx="5" fill="url(#innerGearGrad)" transform="rotate(108)" />
+   <rect x="-5" y="-100" width="10" height="24" rx="5" fill="url(#innerGearGrad)" transform="rotate(120)" />
+   <rect x="-5" y="-100" width="10" height="24" rx="5" fill="url(#innerGearGrad)" transform="rotate(132)" />
+   <rect x="-5" y="-100" width="10" height="24" rx="5" fill="url(#innerGearGrad)" transform="rotate(144)" />
+   <rect x="-5" y="-100" width="10" height="24" rx="5" fill="url(#innerGearGrad)" transform="rotate(156)" />
+   <rect x="-5" y="-100" width="10" height="24" rx="5" fill="url(#innerGearGrad)" transform="rotate(168)" />
+   <rect x="-5" y="-100" width="10" height="24" rx="5" fill="url(#innerGearGrad)" transform="rotate(180)" />
+   <rect x="-5" y="-100" width="10" height="24" rx="5" fill="url(#innerGearGrad)" transform="rotate(192)" />
+   <rect x="-5" y="-100" width="10" height="24" rx="5" fill="url(#innerGearGrad)" transform="rotate(204)" />
+   <rect x="-5" y="-100" width="10" height="24" rx="5" fill="url(#innerGearGrad)" transform="rotate(216)" />
+   <rect x="-5" y="-100" width="10" height="24" rx="5" fill="url(#innerGearGrad)" transform="rotate(228)" />
+   <rect x="-5" y="-100" width="10" height="24" rx="5" fill="url(#innerGearGrad)" transform="rotate(240)" />
+   <rect x="-5" y="-100" width="10" height="24" rx="5" fill="url(#innerGearGrad)" transform="rotate(252)" />
+   <rect x="-5" y="-100" width="10" height="24" rx="5" fill="url(#innerGearGrad)" transform="rotate(264)" />
+   <rect x="-5" y="-100" width="10" height="24" rx="5" fill="url(#innerGearGrad)" transform="rotate(276)" />
+   <rect x="-5" y="-100" width="10" height="24" rx="5" fill="url(#innerGearGrad)" transform="rotate(288)" />
+   <rect x="-5" y="-100" width="10" height="24" rx="5" fill="url(#innerGearGrad)" transform="rotate(300)" />
+   <rect x="-5" y="-100" width="10" height="24" rx="5" fill="url(#innerGearGrad)" transform="rotate(312)" />
+   <rect x="-5" y="-100" width="10" height="24" rx="5" fill="url(#innerGearGrad)" transform="rotate(324)" />
+   <rect x="-5" y="-100" width="10" height="24" rx="5" fill="url(#innerGearGrad)" transform="rotate(336)" />
+   <rect x="-5" y="-100" width="10" height="24" rx="5" fill="url(#innerGearGrad)" transform="rotate(348)" />
+   <circle cx="0" cy="0" r="75" fill="none" stroke="url(#innerGearGrad)" stroke-width="20" />
+</g>
+
+<!-- Outer main gear -->
+<g transform="translate(256, 256)" filter="url(#gearShadow)" opacity="0.7" >
+   <rect x="-7" y="-174" width="14" height="30" rx="7" fill="url(#outerGearGrad)" />
+   <rect x="-7" y="-174" width="14" height="30" rx="7" fill="url(#outerGearGrad)" transform="rotate(10)" />
+   <rect x="-7" y="-174" width="14" height="30" rx="7" fill="url(#outerGearGrad)" transform="rotate(20)" />
+   <rect x="-7" y="-174" width="14" height="30" rx="7" fill="url(#outerGearGrad)" transform="rotate(30)" />
+   <rect x="-7" y="-174" width="14" height="30" rx="7" fill="url(#outerGearGrad)" transform="rotate(40)" />
+   <rect x="-7" y="-174" width="14" height="30" rx="7" fill="url(#outerGearGrad)" transform="rotate(50)" />
+   <rect x="-7" y="-174" width="14" height="30" rx="7" fill="url(#outerGearGrad)" transform="rotate(60)" />
+   <rect x="-7" y="-174" width="14" height="30" rx="7" fill="url(#outerGearGrad)" transform="rotate(70)" />
+   <rect x="-7" y="-174" width="14" height="30" rx="7" fill="url(#outerGearGrad)" transform="rotate(80)" />
+   <rect x="-7" y="-174" width="14" height="30" rx="7" fill="url(#outerGearGrad)" transform="rotate(90)" />
+   <rect x="-7" y="-174" width="14" height="30" rx="7" fill="url(#outerGearGrad)" transform="rotate(100)" />
+   <rect x="-7" y="-174" width="14" height="30" rx="7" fill="url(#outerGearGrad)" transform="rotate(110)" />
+   <rect x="-7" y="-174" width="14" height="30" rx="7" fill="url(#outerGearGrad)" transform="rotate(120)" />
+   <rect x="-7" y="-174" width="14" height="30" rx="7" fill="url(#outerGearGrad)" transform="rotate(130)" />
+   <rect x="-7" y="-174" width="14" height="30" rx="7" fill="url(#outerGearGrad)" transform="rotate(140)" />
+   <rect x="-7" y="-174" width="14" height="30" rx="7" fill="url(#outerGearGrad)" transform="rotate(150)" />
+   <rect x="-7" y="-174" width="14" height="30" rx="7" fill="url(#outerGearGrad)" transform="rotate(160)" />
+   <rect x="-7" y="-174" width="14" height="30" rx="7" fill="url(#outerGearGrad)" transform="rotate(170)" />
+   <rect x="-7" y="-174" width="14" height="30" rx="7" fill="url(#outerGearGrad)" transform="rotate(180)" />
+   <rect x="-7" y="-174" width="14" height="30" rx="7" fill="url(#outerGearGrad)" transform="rotate(190)" />
+   <rect x="-7" y="-174" width="14" height="30" rx="7" fill="url(#outerGearGrad)" transform="rotate(200)" />
+   <rect x="-7" y="-174" width="14" height="30" rx="7" fill="url(#outerGearGrad)" transform="rotate(210)" />
+   <rect x="-7" y="-174" width="14" height="30" rx="7" fill="url(#outerGearGrad)" transform="rotate(220)" />
+   <rect x="-7" y="-174" width="14" height="30" rx="7" fill="url(#outerGearGrad)" transform="rotate(230)" />
+   <rect x="-7" y="-174" width="14" height="30" rx="7" fill="url(#outerGearGrad)" transform="rotate(240)" />
+   <rect x="-7" y="-174" width="14" height="30" rx="7" fill="url(#outerGearGrad)" transform="rotate(250)" />
+   <rect x="-7" y="-174" width="14" height="30" rx="7" fill="url(#outerGearGrad)" transform="rotate(260)" />
+   <rect x="-7" y="-174" width="14" height="30" rx="7" fill="url(#outerGearGrad)" transform="rotate(270)" />
+   <rect x="-7" y="-174" width="14" height="30" rx="7" fill="url(#outerGearGrad)" transform="rotate(280)" />
+   <rect x="-7" y="-174" width="14" height="30" rx="7" fill="url(#outerGearGrad)" transform="rotate(290)" />
+   <rect x="-7" y="-174" width="14" height="30" rx="7" fill="url(#outerGearGrad)" transform="rotate(300)" />
+   <rect x="-7" y="-174" width="14" height="30" rx="7" fill="url(#outerGearGrad)" transform="rotate(310)" />
+   <rect x="-7" y="-174" width="14" height="30" rx="7" fill="url(#outerGearGrad)" transform="rotate(320)" />
+   <rect x="-7" y="-174" width="14" height="30" rx="7" fill="url(#outerGearGrad)" transform="rotate(330)" />
+   <rect x="-7" y="-174" width="14" height="30" rx="7" fill="url(#outerGearGrad)" transform="rotate(340)" />
+   <rect x="-7" y="-174" width="14" height="30" rx="7" fill="url(#outerGearGrad)" transform="rotate(350)" />
+
+   <!-- Spokes -->
+   <rect x="-11" y="-150" width="22" height="136" fill="url(#outerGearGrad)" transform="rotate(-30)" />
+   <rect x="-11" y="-150" width="22" height="136" fill="url(#outerGearGrad)" transform="rotate(90)" />
+   <rect x="-11" y="-150" width="22" height="136" fill="url(#outerGearGrad)" transform="rotate(210)" />
+
+   <!-- Outer Rim -->
+   <circle cx="0" cy="0" r="140" fill="none" stroke="url(#outerGearGrad)" stroke-width="24" />
+
+   <!-- Center Axle -->
+   <circle cx="0" cy="0" r="20"  fill="none" stroke="url(#outerGearGrad)" stroke-width="15" />
+</g>
+
+</svg>

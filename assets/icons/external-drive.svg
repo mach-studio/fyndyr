@@ -1,0 +1,98 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1024">
+<defs>
+   <linearGradient id="body" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#c88820"/>
+      <stop offset="12%" stop-color="#ffd24a"/>
+      <stop offset="35%" stop-color="#f5b030"/>
+      <stop offset="65%" stop-color="#f5b030"/>
+      <stop offset="88%" stop-color="#ffd24a"/>
+      <stop offset="100%" stop-color="#c88820"/>
+   </linearGradient>
+   <linearGradient id="bodyShade" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+      <stop offset="25%" stop-color="#ffffff" stop-opacity="0.08"/>
+      <stop offset="75%" stop-color="#000000" stop-opacity="0.04"/>
+      <stop offset="100%" stop-color="#000000" stop-opacity="0.14"/>
+   </linearGradient>
+   <radialGradient id="bodyGlow" cx="28%" cy="16%" r="58%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.28"/>
+      <stop offset="40%" stop-color="#ffffff" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+   </radialGradient>
+   <linearGradient id="base" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e8e8e8" />
+      <stop offset="100%" stop-color="#bfbfbf" />
+   </linearGradient>
+   <linearGradient id="highlight" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.12" />
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="82%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0.22" />
+   </linearGradient>
+   <!-- Arch Linux half circle -->
+   <clipPath id="cut-bottom">
+      <rect x="372" y="222" width="52" height="28" />
+   </clipPath>
+   <filter id="bodyShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feGaussianBlur stdDeviation="9" />
+   </filter>
+   <filter id="logoShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="6" />
+      <feOffset dx="2" dy="8" result="offsetblur" />
+      <feComponentTransfer>
+         <feFuncA type="linear" slope="0.4" />
+      </feComponentTransfer>
+      <feMerge>
+         <feMergeNode />
+         <feMergeNode in="SourceGraphic" />
+      </feMerge>
+   </filter>
+</defs>
+
+<!-- Main body -->
+<rect x="40" y="60" width="720" height="920" rx="62" fill="#000000" opacity=".25" filter="url(#bodyShadow)" />
+<rect x="50" y="40" width="700" height="900" rx="62" fill="url(#body)" />
+<rect x="50" y="40" width="700" height="900" rx="62" fill="url(#bodyShade)" />
+<rect x="50" y="40" width="700" height="900" rx="62" fill="url(#bodyGlow)" />
+
+<!-- Trident -->
+<g filter="url(#logoShadow)">
+   <g fill="#b96410">
+      <path d="
+         M400,190
+         L370,250
+         H430" />
+      <circle cx="400" cy="245" r="10" fill="#f8b000" clip-path="url(#cut-bottom)" />
+      <circle cx="315" cy="395" r="30" />
+      <rect x="462" y="305" width="50" height="50" rx="4" />
+      <circle id="base-circle" cx="400" cy="674" r="40" />
+   </g>
+</g>
+
+<!-- Trident prongs -->
+<g fill="none" stroke="#b96410" stroke-width="17" stroke-linecap="butt" stroke-linejoin="round">
+   <path d="
+      M400,250
+      V636
+      M400,560
+      L325,485
+      Q315,475 315,455
+      V415
+      M400,485
+      L475,410
+      Q485,400 485,386
+      V350 "/>
+</g>
+
+<!-- Bottom plate -->
+<rect x="50" y="830" width="700" height="120" rx="60" fill="url(#base)" />
+<rect x="50" y="830" width="700" height="120" rx="60" fill="url(#highlight)" />
+
+<!-- Morse Code "A" -->
+<circle cx="500" cy="890" r="18" fill="#00aa00" />
+<line x1="570" y1="890" x2="640" y2="890" fill="#00aa00" stroke="#00aa00" stroke-width="36" stroke-linecap="round" />
+
+<!-- Outer edge -->
+<rect x="50" y="40" width="700" height="910" rx="60" fill="none" stroke="#7c7e83" stroke-opacity="0.45" stroke-width="1" />
+
+</svg>

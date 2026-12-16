@@ -1,0 +1,308 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<defs>
+   <radialGradient id="sphere" cx="0.48" cy="0.40" r="0.62">
+      <stop offset="0" stop-color="#0a1a66"/>
+      <stop offset="0.5" stop-color="#123bb8"/>
+      <stop offset="0.82" stop-color="#2f6fe0"/>
+      <stop offset="1" stop-color="#5fa5f7"/>
+   </radialGradient>
+   <radialGradient id="under" cx="0.5" cy="1" r="0.55">
+      <stop offset="0" stop-color="#8fdcff" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#8fdcff" stop-opacity="0"/>
+   </radialGradient>
+   <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity="0.5"/>
+      <stop offset="0.35" stop-color="#fff" stop-opacity="0"/>
+   </linearGradient>
+   <filter id="connectionGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="11" result="blur"/>
+      <feColorMatrix in="blur" type="matrix"
+         values="0 0 0 0 0.55
+                 0 0 0 0 0.85
+                 0 0 0 0 1
+                 0 0 0 1 0"/>
+      <feMerge>
+         <feMergeNode/>
+         <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+   </filter>
+   <filter id="softGlow" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="14" result="blur"/>
+      <feMerge>
+         <feMergeNode in="blur"/>
+         <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+   </filter>
+   <radialGradient id="nodeGlow">
+      <stop offset="0" stop-color="#e0f4ff" stop-opacity="0.9"/>
+      <stop offset="0.4" stop-color="#b8e0ff" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#b8e0ff" stop-opacity="0"/>
+   </radialGradient>
+   <linearGradient id="arcGlow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#bde8ff" stop-opacity="0.05"/>
+      <stop offset="25%" stop-color="#bde8ff" stop-opacity="0.38"/>
+      <stop offset="48%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="52%" stop-color="#ffffff" stop-opacity="1"/>
+      <stop offset="75%" stop-color="#bde8ff" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#bde8ff" stop-opacity="0.05"/>
+   </linearGradient>
+   <linearGradient id="arcBlue" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6fcaff" stop-opacity="0.05"/>
+      <stop offset="50%" stop-color="#d9f4ff" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#6fcaff" stop-opacity="0.05"/>
+   </linearGradient>
+   <clipPath id="ball">
+      <circle cx="512.5" cy="512" r="400"/>
+   </clipPath>
+</defs>
+
+<!-- Earth -->
+<circle cx="512" cy="512" r="400" fill="url(#sphere)"/>
+<circle cx="512" cy="512" r="400" fill="url(#under)" clip-path="url(#ball)"/>
+
+<!-- Major-city lights: approximate North American geography -->
+<g fill="#ffffff" clip-path="url(#ball)">
+   <circle cx="374" cy="380" r="1.9" opacity="0.87"/><!-- Seattle -->
+   <circle cx="366" cy="397" r="1.4" opacity="0.87"/><!-- Portland -->
+   <circle cx="349" cy="462" r="2.2" opacity="0.92"/><!-- San Francisco -->
+   <circle cx="357" cy="457" r="1.2" opacity="0.88"/><!-- Sacramento -->
+   <circle cx="372" cy="500" r="5.6" opacity="0.92"/><!-- Los Angeles -->
+   <circle cx="378" cy="513" r="1.7" opacity="0.89"/><!-- San Diego -->
+   <circle cx="412" cy="512" r="1.8" opacity="0.89"/><!-- Phoenix -->
+   <circle cx="398" cy="485" r="1.3" opacity="0.89"/><!-- Las Vegas -->
+   <circle cx="428" cy="449" r="1.2" opacity="0.89"/><!-- Salt Lake -->
+   <circle cx="476" cy="461" r="1.8" opacity="0.90"/><!-- Denver -->
+   <circle cx="461" cy="501" r="1.1" opacity="0.90"/><!-- Albuquerque -->
+   <circle cx="537" cy="522" r="2.0" opacity="0.92"/><!-- Dallas -->
+   <circle cx="550" cy="548" r="3.1" opacity="0.92"/><!-- Houston -->
+   <circle cx="524" cy="552" r="1.3" opacity="0.90"/><!-- San Antonio -->
+   <circle cx="530" cy="544" r="1.2" opacity="0.90"/><!-- Austin -->
+   <circle cx="531" cy="499" r="1.0" opacity="0.90"/><!-- Oklahoma -->
+   <circle cx="552" cy="500" r="1.2" opacity="0.90"/><!-- Kansas City -->
+   <circle cx="557" cy="415" r="1.5" opacity="0.89"/><!-- Minneapolis -->
+   <circle cx="598" cy="439" r="4.4" opacity="0.92"/><!-- Chicago -->
+   <circle cx="584" cy="469" r="1.2" opacity="0.89"/><!-- St Louis -->
+   <circle cx="628" cy="431" r="1.6" opacity="0.89"/><!-- Detroit -->
+   <circle cx="639" cy="436" r="1.3" opacity="0.88"/><!-- Cleveland -->
+   <circle cx="633" cy="451" r="1.2" opacity="0.89"/><!-- Columbus -->
+   <circle cx="611" cy="456" r="1.1" opacity="0.89"/><!-- Indianapolis -->
+   <circle cx="612" cy="487" r="1.3" opacity="0.89"/><!-- Nashville -->
+   <circle cx="633" cy="506" r="1.9" opacity="0.89"/><!-- Atlanta -->
+   <circle cx="657" cy="489" r="1.3" opacity="0.88"/><!-- Charlotte -->
+   <circle cx="672" cy="481" r="1.1" opacity="0.88"/><!-- Raleigh -->
+   <circle cx="670" cy="585" r="3.7" opacity="0.88"/><!-- Miami -->
+   <circle cx="664" cy="547" r="1.2" opacity="0.88"/><!-- Orlando -->
+   <circle cx="656" cy="553" r="1.2" opacity="0.88"/><!-- Tampa -->
+   <circle cx="593" cy="544" r="1.1" opacity="0.89"/><!-- New Orleans -->
+   <circle cx="588" cy="499" r="1.0" opacity="0.90"/><!-- Memphis -->
+   <circle cx="676" cy="452" r="2.1" opacity="0.92"/><!-- Washington -->
+   <circle cx="678" cy="448" r="1.1" opacity="0.88"/><!-- Baltimore -->
+   <circle cx="686" cy="440" r="1.9" opacity="0.87"/><!-- Philadelphia -->
+   <circle cx="691" cy="432" r="4.5" opacity="0.92"/><!-- New York -->
+   <circle cx="705" cy="414" r="2.9" opacity="0.87"/><!-- Boston -->
+   <circle cx="653" cy="443" r="1.2" opacity="0.88"/><!-- Pittsburgh -->
+   <circle cx="655" cy="421" r="1.0" opacity="0.88"/><!-- Buffalo -->
+   <circle cx="384" cy="225" r="2.8" opacity="0.88"/><!-- Anchorage -->
+   <circle cx="399" cy="285" r="1.3" opacity="0.86"/><!-- Fairbanks -->
+   <circle cx="130" cy="508" r="1.3" opacity="0.86"/><!-- Honolulu -->
+
+   <circle cx="374" cy="366" r="1.8" opacity="0.87"/><!-- Vancouver -->
+   <circle cx="430" cy="360" r="1.5" opacity="0.88"/><!-- Calgary -->
+   <circle cx="437" cy="340" r="1.4" opacity="0.87"/><!-- Edmonton -->
+   <circle cx="529" cy="375" r="1.3" opacity="0.88"/><!-- Winnipeg -->
+   <circle cx="650" cy="415" r="2.8" opacity="0.92"/><!-- Toronto -->
+   <circle cx="668" cy="396" r="1.4" opacity="0.87"/><!-- Ottawa -->
+   <circle cx="681" cy="392" r="2.3" opacity="0.92"/><!-- Montreal -->
+   <circle cx="690" cy="378" r="2.2" opacity="0.86"/><!-- Quebec -->
+   <circle cx="740" cy="381" r="1.1" opacity="0.85"/><!-- Halifax -->
+   <circle cx="370" cy="372" r="1.1" opacity="0.87"/><!-- Victoria -->
+
+   <circle cx="520" cy="634" r="5.3" opacity="0.92"/><!-- Mexico City -->
+   <circle cx="509" cy="584" r="1.3" opacity="0.90"/><!-- Monterrey -->
+   <circle cx="483" cy="627" r="1.5" opacity="0.89"/><!-- Guadalajara -->
+   <circle cx="379" cy="515" r="1.2" opacity="0.89"/><!-- Tijuana -->
+   <circle cx="598" cy="674" r="1.1" opacity="0.87"/><!-- Guatemala -->
+   <circle cx="610" cy="681" r="1.0" opacity="0.87"/><!-- San Salvador -->
+   <circle cx="628" cy="676" r="0.9" opacity="0.87"/><!-- Tegucigalpa -->
+   <circle cx="637" cy="691" r="1.9" opacity="0.86"/><!-- Managua -->
+   <circle cx="658" cy="705" r="3.0" opacity="0.85"/><!-- San Jose -->
+   <circle cx="699" cy="706" r="2.1" opacity="0.84"/><!-- Panama City -->
+   <circle cx="620" cy="720" r="4.4" opacity="0.92"/><!-- Bogotá -->
+   <circle cx="480" cy="800" r="3.3" opacity="0.91"/><!-- Lima -->
+   <circle cx="680" cy="850" r="5.8" opacity="0.93"/><!-- São Paulo -->
+   <circle cx="710" cy="840" r="2.2" opacity="0.91"/><!-- Rio de Janeiro -->
+
+   <!-- Arch Logo -->
+   <ellipse rx="24" ry="32" cx="460" cy="554" opacity="0.1" />
+
+   <!-- Some random South America points -->
+   <circle cx="671" cy="736" r="0.4" opacity="0.47"/>
+   <circle cx="703" cy="719" r="0.5" opacity="0.65"/>
+   <circle cx="509" cy="647" r="0.5" opacity="0.59"/>
+   <circle cx="643" cy="685" r="0.8" opacity="0.46"/>
+   <circle cx="579" cy="691" r="0.6" opacity="0.48"/>
+   <circle cx="683" cy="699" r="0.5" opacity="0.75"/>
+   <circle cx="680" cy="671" r="0.6" opacity="0.73"/>
+   <circle cx="659" cy="808" r="0.8" opacity="0.66"/>
+   <circle cx="656" cy="806" r="0.8" opacity="0.49"/>
+   <circle cx="677" cy="665" r="0.8" opacity="0.47"/>
+   <circle cx="709" cy="747" r="0.6" opacity="0.54"/>
+   <circle cx="654" cy="737" r="0.9" opacity="0.58"/>
+   <circle cx="590" cy="815" r="0.9" opacity="0.61"/>
+   <circle cx="665" cy="774" r="0.9" opacity="0.66"/>
+   <circle cx="589" cy="694" r="0.7" opacity="0.58"/>
+   <circle cx="587" cy="698" r="0.6" opacity="0.42"/>
+
+   <circle cx="712" cy="576" r="0.8" opacity="0.68"/>
+   <circle cx="390" cy="611" r="0.1" opacity="0.62"/>
+   <circle cx="523" cy="606" r="0.8" opacity="0.48"/>
+   <circle cx="281" cy="729" r="0.3" opacity="0.52"/>
+   <circle cx="281" cy="736" r="0.5" opacity="0.62"/>
+   <circle cx="472" cy="376" r="0.1" opacity="0.62"/>
+   <circle cx="673" cy="802" r="0.1" opacity="0.48"/>
+   <circle cx="771" cy="305" r="0.8" opacity="0.48"/>
+   <circle cx="686" cy="435" r="0.1" opacity="0.62"/>
+   <circle cx="609" cy="474" r="0.1" opacity="0.8"/>
+   <circle cx="498" cy="189" r="0.4" opacity="0.62"/>
+   <circle cx="375" cy="456" r="0.8" opacity="0.8"/>
+   <circle cx="568" cy="351" r="0.4" opacity="0.68"/>
+   <circle cx="722" cy="483" r="0.8" opacity="0.58"/>
+   <circle cx="374" cy="516" r="0.4" opacity="0.58"/>
+   <circle cx="488" cy="446" r="0.5" opacity="0.8"/>
+   <circle cx="750" cy="447" r="0.3" opacity="0.74"/>
+   <circle cx="590" cy="763" r="0.1" opacity="0.68"/>
+   <circle cx="539" cy="557" r="0.4" opacity="0.42"/>
+   <circle cx="462" cy="568" r="0.1" opacity="0.30"/>
+   <circle cx="842" cy="348" r="0.1" opacity="0.58"/>
+   <circle cx="530" cy="161" r="0.5" opacity="0.42"/>
+   <circle cx="409" cy="454" r="0.8" opacity="0.8"/>
+   <circle cx="420" cy="623" r="0.8" opacity="0.62"/>
+   <circle cx="773" cy="350" r="0.1" opacity="0.8"/>
+   <circle cx="719" cy="195" r="0.3" opacity="0.52"/>
+   <circle cx="418" cy="499" r="0.1" opacity="0.58"/>
+   <circle cx="619" cy="483" r="0.1" opacity="0.48"/>
+   <circle cx="754" cy="245" r="0.8" opacity="0.62"/>
+   <circle cx="359" cy="416" r="0.4" opacity="0.68"/>
+   <circle cx="782" cy="266" r="0.5" opacity="0.58"/>
+   <circle cx="532" cy="364" r="0.8" opacity="0.68"/>
+   <circle cx="608" cy="664" r="0.5" opacity="0.42"/>
+   <circle cx="511" cy="435" r="0.8" opacity="0.8"/>
+   <circle cx="422" cy="355" r="0.4" opacity="0.48"/>
+   <circle cx="377" cy="389" r="0.4" opacity="0.68"/>
+   <circle cx="551" cy="378" r="0.3" opacity="0.42"/>
+   <circle cx="729" cy="745" r="0.4" opacity="0.58"/>
+   <circle cx="635" cy="708" r="0.8" opacity="0.52"/>
+</g>
+
+<g fill="none" stroke-linecap="round" clip-path="url(#ball)">
+   <g filter="url(#connectionGlow)" opacity="0.55">
+      <path d="M300,260 C382,145 548,125 640,180" stroke="url(#arcBlue)" stroke-width="20"/>
+      <path d="M300,260 C350,302 414,333 460,360" stroke="url(#arcGlow)" stroke-width="18"/>
+      <path d="M460,360 C423,423 388,508 364,600" stroke="url(#arcBlue)" stroke-width="20"/>
+      <path d="M364,600 C428,572 495,572 560,600" stroke="url(#arcGlow)" stroke-width="18"/>
+      <path d="M560,600 C510,695 421,789 360,840" stroke="url(#arcBlue)" stroke-width="20"/>
+      <path d="M560,600 C640,570 724,532 780,500" stroke="url(#arcGlow)" stroke-width="19"/>
+      <path d="M780,500 C786,598 762,706 720,800" stroke="url(#arcBlue)" stroke-width="20"/>
+      <path d="M460,360 C500,410 541,503 560,600" stroke="url(#arcGlow)" stroke-width="18"/>
+      <path d="M170,450 C258,425 365,391 460,360" stroke="url(#arcBlue)" stroke-width="18"/>
+      <path d="M680,320 C724,369 756,432 780,500" stroke="url(#arcGlow)" stroke-width="18"/>
+      <path d="M680,320 C663,264 652,211 640,180" stroke="url(#arcBlue)" stroke-width="18"/>
+   </g>
+
+   <!-- Crisp luminous cores -->
+   <g stroke="url(#arcGlow)" stroke-width="5.5">
+      <path d="M300,260 C382,145 548,125 640,180" />
+      <path d="M300,260 C350,302 414,333 460,360" />
+      <path d="M460,360 C423,423 388,508 364,600" />
+      <path d="M364,600 C428,572 495,572 560,600" />
+      <path d="M560,600 C510,695 421,789 360,840" />
+      <path d="M560,600 C640,570 724,532 780,500" />
+      <path d="M780,500 C786,598 762,706 720,800" />
+      <path d="M460,360 C500,410 541,503 560,600" />
+      <path d="M170,450 C258,425 365,391 460,360" />
+      <path d="M680,320 C724,369 756,432 780,500" />
+      <path d="M680,320 C663,264 652,211 640,180" />
+   </g>
+
+   <!-- Small high-energy highlights along the paths -->
+   <g stroke="#ffffff" stroke-width="2.2" opacity="0.65" stroke-dasharray="1 28">
+      <path d="M300,260 C382,145 548,125 640,180" />
+      <path d="M300,260 C350,302 414,333 460,360" />
+      <path d="M460,360 C423,423 388,508 364,600" />
+      <path d="M364,600 C428,572 495,572 560,600" />
+      <path d="M560,600 C510,695 421,789 360,840" />
+      <path d="M560,600 C640,570 724,532 780,500" />
+      <path d="M780,500 C786,598 762,706 720,800" />
+      <path d="M460,360 C500,410 541,503 560,600" />
+      <path d="M170,450 C258,425 365,391 460,360" />
+      <path d="M680,320 C724,369 756,432 780,500" />
+   </g>
+
+   <!-- Horizon-reaching connections, curved to reinforce the spherical surface -->
+   <g stroke="url(#arcBlue)">
+      <path d="M300,260 C190,285 111,338 80,400" stroke-width="15" opacity="0.34" />
+      <path d="M170,450 C96,420 38,371 -8,300" stroke-width="15" opacity="0.30" />
+      <path d="M364,600 C252,662 155,744 72,412" stroke-width="15" opacity="0.30" />
+      <path d="M360,840 C291,895 222,947 180,980" stroke-width="15" opacity="0.30" />
+      <path d="M680,320 C744,252 818,193 880,160" stroke-width="15" opacity="0.32" />
+      <path d="M780,500 C862,475 936,462 1000,480" stroke-width="15" opacity="0.30" />
+      <path d="M720,800 C806,844 878,904 940,960" stroke-width="15" opacity="0.28" />
+   </g>
+
+   <g stroke="url(#arcGlow)" stroke-width="4.5">
+      <path d="M300,260 C190,285 111,338 80,400" />
+      <path d="M170,450 C96,420 38,371 -8,300" />
+      <path d="M364,600 C252,662 155,744 72,412" />
+      <path d="M360,840 C291,895 222,947 180,980" />
+      <path d="M680,320 C744,252 818,193 880,160" />
+      <path d="M780,500 C862,475 936,462 1000,480" />
+      <path d="M720,800 C806,844 878,904 940,960" />
+   </g>
+</g>
+
+<!-- Bright glowing hubs -->
+<g filter="url(#softGlow)">
+   <circle cx="300" cy="260" r="52" fill="url(#nodeGlow)"/>
+   <circle cx="640" cy="180" r="48" fill="url(#nodeGlow)"/>
+   <circle cx="170" cy="450" r="30" fill="url(#nodeGlow)"/>
+   <circle cx="780" cy="500" r="56" fill="url(#nodeGlow)"/>
+   <circle cx="560" cy="600" r="62" fill="url(#nodeGlow)"/>
+   <circle cx="371" cy="601" r="52" fill="url(#nodeGlow)"/>
+   <circle cx="360" cy="840" r="44" fill="url(#nodeGlow)"/>
+   <circle cx="720" cy="800" r="48" fill="url(#nodeGlow)"/>
+   <circle cx="460" cy="360" r="50" fill="url(#nodeGlow)"/>
+   <circle cx="680" cy="320" r="46" fill="url(#nodeGlow)"/>
+</g>
+
+<!-- Mid rings -->
+<g fill="#c8e8ff" stroke="#fff" stroke-opacity="0.9">
+   <circle cx="300" cy="260" r="22" stroke-width="3.5"/>
+   <circle cx="640" cy="180" r="20" stroke-width="3.5"/>
+   <circle cx="170" cy="450" r="15" stroke-width="3.5"/>
+   <circle cx="780" cy="500" r="24" stroke-width="3.5"/>
+   <circle cx="560" cy="600" r="28" stroke-width="4.5"/>
+   <circle cx="371" cy="601" r="22" stroke-width="3.5"/>
+   <circle cx="360" cy="840" r="18" stroke-width="3.5"/>
+   <circle cx="720" cy="800" r="20" stroke-width="3.5"/>
+   <circle cx="460" cy="360" r="21" stroke-width="3.5"/>
+   <circle cx="680" cy="320" r="19" stroke-width="3.5"/>
+</g>
+
+<!-- Bright cores -->
+<g fill="#fff">
+   <circle cx="300" cy="260" r="11"/>
+   <circle cx="640" cy="180" r="10"/>
+   <circle cx="170" cy="450" r="5"/>
+   <circle cx="780" cy="500" r="12"/>
+   <circle cx="560" cy="600" r="14"/>
+   <circle cx="371" cy="601" r="12"/>
+   <circle cx="360" cy="840" r="9"/>
+   <circle cx="720" cy="800" r="10"/>
+   <circle cx="460" cy="360" r="10.5"/>
+   <circle cx="680" cy="320" r="9.5"/>
+</g>
+
+<!-- Rim highlight -->
+<circle cx="512.5" cy="512" r="398" fill="none" stroke="url(#rim)" stroke-width="4.5"/>
+
+</svg>

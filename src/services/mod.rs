@@ -1,0 +1,17 @@
+pub mod background;
+pub mod drag_and_drop;
+pub mod error;
+pub mod file_ops;
+pub mod forward_history;
+pub mod generation;
+pub mod listing;
+pub mod operations;
+pub mod persistence;
+pub mod private_files;
+pub mod rename_state;
+pub mod rename_target;
+pub mod search;
+pub mod shutdown;
+pub mod sort;
+pub mod trash_protection;
+pub mod trash_restore;

@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<defs>
+   <linearGradient id="bgGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#60d1ff" />
+      <stop offset="45%" stop-color="#2a8df7" />
+      <stop offset="100%" stop-color="#1758dc" />
+   </linearGradient>
+   <linearGradient id="innerRim" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.45" />
+      <stop offset="25%" stop-color="#ffffff" stop-opacity="0" />
+      <stop offset="100%" stop-color="#09297a" stop-opacity="0.35" />
+   </linearGradient>
+   <linearGradient id="bellyGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="68%" stop-color="#eef7ff" />
+      <stop offset="100%" stop-color="#c6e2ff" />
+   </linearGradient>
+   <linearGradient id="plumageGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2c3a4e" />
+      <stop offset="55%" stop-color="#161f2c" />
+      <stop offset="100%" stop-color="#0c121a" />
+   </linearGradient>
+   <linearGradient id="wingGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#384961" />
+      <stop offset="50%" stop-color="#1b2636" />
+      <stop offset="100%" stop-color="#0e1520" />
+   </linearGradient>
+   <linearGradient id="beakGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffb830" />
+      <stop offset="100%" stop-color="#e07008" />
+   </linearGradient>
+   <filter id="bodyShadow" x="-15%" y="-15%" width="130%" height="140%">
+      <feGaussianBlur stdDeviation="9" />
+   </filter>
+   <filter id="logoShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="6" />
+      <feOffset dx="2" dy="8" result="offsetblur" />
+      <feComponentTransfer>
+         <feFuncA type="linear" slope="0.4" />
+      </feComponentTransfer>
+      <feMerge>
+         <feMergeNode />
+         <feMergeNode in="SourceGraphic" />
+      </feMerge>
+   </filter>
+</defs>
+
+<rect x="40" y="66" width="944" height="944" rx="220" fill="#000000" opacity=".25" filter="url(#bodyShadow)" />
+<rect x="40" y="40" width="944" height="944" rx="220" ry="220" fill="url(#bgGrad)" />
+<rect x="44" y="44" width="936" height="936" rx="216" ry="216" fill="none" stroke="url(#innerRim)" stroke-width="8" />
+
+<g filter="url(#logoShadow)">
+   <path d="
+      M517.9,468.73
+      L413.67,521.83
+      Q397.93,529.7 413.67,537.57
+      L517.9,551.33
+      Z" fill="url(#beakGrad)" />
+   <line x1="427.43" y1="530.68" x2="512" y2="530.68" stroke="#9e4300" stroke-width="2.95" stroke-linecap="round" opacity="0.55" />
+   <path d="
+      M512,480.53
+      C512,392.03 502.17,283.87 512,205.2
+      C523.8,131.45 586.73,93.1 672.28,93.1
+      C809.95,93.1 895.5,200.28 895.5,362.53
+      L895.5,731.28
+      C895.5,842.4 829.62,911.23 716.53,911.23
+      L583.78,911.23
+      C534.62,911.23 512,878.78 512,824.7
+      Z" fill="url(#plumageGrad)" />
+   <path d="
+      M512,475.62
+      C512,377.28 515.93,274.03 531.67,219.95
+      C547.4,167.83 593.62,148.17 649.67,148.17
+      C726.37,148.17 770.62,210.12 757.83,305.5
+      C746.03,377.28 718.5,416.62 730.3,475.62
+      C744.07,549.37 780.45,618.2 780.45,721.45
+      C780.45,826.67 721.45,888.62 628.03,888.62
+      L567.07,888.62
+      C527.73,888.62 512,862.07 512,814.87
+      Z" fill="url(#bellyGrad)" />
+   <g filter="url(#wingShadow)">
+      <path d="
+         M757.83,429.4
+         C842.4,453 934.83,547.4 948.6,665.4
+         C954.5,714.57 921.07,734.23 891.57,698.83
+         C849.28,647.7 801.1,564.12 748,482.5
+         Z" fill="url(#wingGrad)" />
+      <path d="
+         M763.73,435.3
+         C842.4,458.9 926.97,547.4 940.73,659.5" fill="none" stroke="#647b9c" stroke-width="3.93" stroke-linecap="round" opacity="0.55" />
+   </g>
+   <path d="
+      M547.4,899.43
+      L665.4,899.43
+      C681.13,899.43 689,917.13 673.27,921.07
+      L541.5,921.07
+      C525.77,921.07 531.67,899.43 547.4,899.43
+      Z" fill="url(#beakGrad)" />
+   <rect x="653.6" y="305.5" width="37.37" height="102.27" rx="18.68" fill="#131d2b" />
+   <rect x="661.47" y="317.3" width="7.87" height="35.4" rx="3.93" fill="#ffffff" opacity="0.25" />
+</g>
+
+<g filter="url(#logoShadow)">
+   <rect x="260.27" y="305.5" width="37.37" height="102.27" rx="18.68" fill="#131d2b" />
+   <rect x="268.13" y="317.3" width="7.87" height="35.4" rx="3.93" fill="#ffffff" opacity="0.22" />
+   <path d="
+      M211.1,665.4
+      C337.95,807 642.78,807 773.57,665.4" fill="none" stroke="#131d2b" stroke-width="37.37" stroke-linecap="round" />
+   <path d="
+      M222.9,659.5
+      C344.83,791.27 635.9,791.27 761.77,659.5" fill="none" stroke="#6b85a6" stroke-width="5.9" stroke-linecap="round" opacity="0.5" />
+</g>
+
+</svg>

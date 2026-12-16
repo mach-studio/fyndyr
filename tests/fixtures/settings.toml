@@ -1,0 +1,23 @@
+# Fyndyr factory defaults
+# (copied to ~/.config/fyndyr/settings.toml on first run)
+theme_name = "FyndyrDark"
+font_family_name = "Inter"
+scale_factor = 1.0
+show_hidden_files = false
+show_readonly_files = false
+
+# Ask before Empty Trash erases what's in the Trash
+# (set false to skip the question)
+confirm_empty_trash = true
+
+# Where a search looks at first: "current_folder" or "this_computer"
+# (switching while searching lasts until Fyndyr quits)
+search_scope = "current_folder"
+
+# Remove cache after hitting this download limit
+# (remote files opened from Fyndyr are downloaded to ~/.cache/fyndyr/remote)
+# (Set to 0 for no limit)
+download_cache_max_mib = 2048
+
+# Empty download cache when Fyndyr quits
+clear_download_cache_on_quit = false

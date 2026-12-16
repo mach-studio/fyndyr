@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<defs>
+   <linearGradient id="wallGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e5e7eb" />
+      <stop offset="30%" stop-color="#f8fafc" />
+      <stop offset="100%" stop-color="#f1f5f9" />
+   </linearGradient>
+   <linearGradient id="roofGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#9c6c3b" />
+      <stop offset="100%" stop-color="#7c532a" />
+   </linearGradient>
+   <linearGradient id="doorGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ff8c00" />
+      <stop offset="100%" stop-color="#e67300" />
+   </linearGradient>
+   <linearGradient id="glassGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#dbeafe" />
+      <stop offset="100%" stop-color="#bfdbfe" />
+   </linearGradient>
+</defs>
+
+<!-- Chimney -->
+<rect x="366" y="64" width="66" height="120" rx="6" fill="#bb0808" stroke="#110000" stroke-width="2" />
+
+<!-- House Main Wall -->
+<polygon points="256,80 56,236 56,488 456,488 456,236" fill="url(#wallGrad)" stroke="#111111" stroke-width="3" stroke-linejoin="round" />
+
+<!-- Roof Under-Shadow -->
+<polygon points="256,80 48,242 56,252 256,96 456,252 464,242" fill="#3f2812" opacity="0.45" />
+
+<!-- Main Pitched Roof -->
+<polygon points="256,16 14,206 46,248 256,84 466,248 498,206" fill="url(#roofGrad)" stroke="#5c3a1a" stroke-width="3" stroke-linejoin="round" />
+
+<!-- Center Roof Ridge Seam -->
+<line x1="256" y1="16" x2="256" y2="84" stroke="#5c3a1a" stroke-width="3" />
+
+<!-- Upstairs Window Frame -->
+<rect x="210" y="166" width="92" height="92" rx="4" fill="#785028" stroke="#4a3016" stroke-width="3" />
+
+<!-- Upstairs Window Pane -->
+<rect x="222" y="178" width="68" height="68" fill="url(#glassGrad)" stroke="#4a3016" stroke-width="2" />
+
+<!-- Window Sash Bar -->
+<line x1="222" y1="212" x2="290" y2="212" stroke="#ffffff" stroke-width="4" />
+<line x1="222" y1="214" x2="290" y2="214" stroke="#94a3b8" stroke-width="1.5" />
+
+<!-- Door Outer Frame -->
+<rect x="198" y="314" width="116" height="174" rx="4" fill="#785028" stroke="#4a3016" stroke-width="3" />
+
+<!-- Orange Door -->
+<rect x="210" y="326" width="92" height="162" fill="url(#doorGrad)" stroke="#4a3016" stroke-width="2" />
+
+<!-- Door Handle -->
+<rect x="285" y="392" width="8" height="34" rx="4" fill="#78716c" stroke="#44403c" stroke-width="1.5" />
+
+<!-- Bottom Threshold Sill -->
+<line x1="196" y1="488" x2="316" y2="488" stroke="#5c3a1a" stroke-width="10" />
+
+</svg>

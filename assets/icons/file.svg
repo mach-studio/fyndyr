@@ -1,0 +1,108 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 512">
+<defs>
+   <filter id="bodyShadow" x="-15%" y="-15%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="9" />
+   </filter>
+   <filter id="flapShadow" x="-30%" y="-30%" width="170%" height="170%">
+      <feGaussianBlur in="SourceAlpha" stdDeviation="5" />
+      <feOffset dx="-2" dy="5" result="offsetblur" />
+      <feComponentTransfer>
+         <feFuncA type="linear" slope="0.35" />
+      </feComponentTransfer>
+      <feMerge>
+         <feMergeNode />
+         <feMergeNode in="SourceGraphic" />
+      </feMerge>
+   </filter>
+   <linearGradient id="page" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fafafa" />
+      <stop offset="60%" stop-color="#efefef" />
+      <stop offset="100%" stop-color="#d9d9d9" />
+   </linearGradient>
+   <linearGradient id="flap" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#cfcfcf" />
+      <stop offset="50%" stop-color="#fefefe" />
+      <stop offset="100%" stop-color="#cfcfcf" />
+   </linearGradient>
+   <g id="dot" fill="#000000" opacity="0.5">
+      <circle cx="0" cy="3" r="3" />
+   </g>
+   <g id="dash" fill="#000000" opacity="0.5">
+      <rect x="0" y="0" width="12" height="6" />
+   </g>
+</defs>
+
+<!-- Soft shadow under the page -->
+<path d="
+   M56,60
+   L292,60
+   L360,128
+   L360,476
+   L40,476
+   L40,76
+   Z" fill="#000000" opacity=".45" filter="url(#bodyShadow)" />
+
+<!-- Page: rounded corners, one corner cut away for the fold -->
+<path d="
+   M56,40
+   L292,40
+   L360,108
+   L360,456
+   Q360,472 344,472
+   L56,472
+   Q40,472 40,456
+   L40,56
+   Q40,40 56,40
+   Z" fill="url(#page)" />
+<path d="
+   M56,40
+   L292,40
+   L360,108
+   L360,456
+   Q360,472 344,472
+   L56,472
+   Q40,472 40,456
+   L40,56
+   Q40,40 56,40
+   Z" fill="none" stroke="#000000" stroke-opacity=".12" stroke-width="2" />
+
+<!-- Folded corner, lit from the upper left -->
+<path d="
+   M292,40
+   L292,92
+   Q292,108 308,108
+   L360,108
+   Z" fill="url(#flap)" filter="url(#flapShadow)" />
+
+<!-- "Mach" -->
+<use href="#dash" x="71" y="200" />
+<use href="#dash" x="89" y="200" />
+<use href="#dot" x="120" y="200" />
+<use href="#dash" x="129" y="200" />
+<use href="#dash" x="157" y="200" />
+<use href="#dot" x="178" y="200" />
+<use href="#dash" x="187" y="200" />
+<use href="#dot" x="208" y="200" />
+<use href="#dot" x="230" y="200" />
+<use href="#dot" x="242" y="200" />
+<use href="#dot" x="254" y="200" />
+<use href="#dot" x="266" y="200" />
+
+<!-- "Studio" -->
+<use href="#dot" x="71" y="320" />
+<use href="#dot" x="83" y="320" />
+<use href="#dot" x="95" y="320" />
+<use href="#dash" x="114" y="320" />
+<use href="#dot" x="145" y="320" />
+<use href="#dot" x="157" y="320" />
+<use href="#dash" x="166" y="320" />
+<use href="#dash" x="194" y="320" />
+<use href="#dot" x="215" y="320" />
+<use href="#dot" x="227" y="320" />
+<use href="#dot" x="249" y="320" />
+<use href="#dot" x="261" y="320" />
+<use href="#dash" x="280" y="320" />
+<use href="#dash" x="298" y="320" />
+<use href="#dash" x="316" y="320" />
+
+</svg>

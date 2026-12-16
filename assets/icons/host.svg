@@ -1,0 +1,230 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<defs>
+   <linearGradient id="aluminumBody" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f2f4f8" />
+      <stop offset="48%" stop-color="#dce1e9" />
+      <stop offset="100%" stop-color="#b6becb" />
+   </linearGradient>
+   <linearGradient id="standNeck" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#9aa3b2" />
+      <stop offset="22%" stop-color="#cfd5df" />
+      <stop offset="78%" stop-color="#e7ebf1" />
+      <stop offset="100%" stop-color="#b4bcc9" />
+   </linearGradient>
+   <linearGradient id="standFoot" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#aeb6c4" />
+      <stop offset="15%" stop-color="#eef1f6" />
+      <stop offset="50%" stop-color="#d8dde6" />
+      <stop offset="85%" stop-color="#eef1f6" />
+      <stop offset="100%" stop-color="#aeb6c4" />
+   </linearGradient>
+   <linearGradient id="bezelGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2c3340" />
+      <stop offset="100%" stop-color="#141820" />
+   </linearGradient>
+   <linearGradient id="screenGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1c2c47" />
+      <stop offset="55%" stop-color="#101826" />
+      <stop offset="100%" stop-color="#080d16" />
+   </linearGradient>
+   <radialGradient id="screenBacklight" cx="50%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.24" />
+      <stop offset="55%" stop-color="#38bdf8" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#0b101a" stop-opacity="0" />
+   </radialGradient>
+   <linearGradient id="screenGlare" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.14" />
+      <stop offset="45%" stop-color="#ffffff" stop-opacity="0.03" />
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
+   </linearGradient>
+   <linearGradient id="tuxBody" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#4e6485" />
+      <stop offset="30%" stop-color="#29374c" />
+      <stop offset="75%" stop-color="#141c29" />
+      <stop offset="100%" stop-color="#090e16" />
+   </linearGradient>
+   <linearGradient id="tuxFlipper" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#607aa1" />
+      <stop offset="45%" stop-color="#28364a" />
+      <stop offset="100%" stop-color="#0d131d" />
+   </linearGradient>
+   <radialGradient id="tuxBelly" cx="50%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="65%" stop-color="#eef6ff" />
+      <stop offset="100%" stop-color="#b8d2f0" />
+   </radialGradient>
+   <linearGradient id="tuxOrange" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffe066" />
+      <stop offset="45%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#c2410c" />
+   </linearGradient>
+   <linearGradient id="tuxRimLeft" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e0f2fe" stop-opacity="0.88" />
+      <stop offset="50%" stop-color="#7dd3fc" stop-opacity="0.52" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.18" />
+   </linearGradient>
+   <linearGradient id="tuxRimRight" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e0f2fe" stop-opacity="0.82" />
+      <stop offset="50%" stop-color="#7dd3fc" stop-opacity="0.46" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.16" />
+   </linearGradient>
+   <filter id="monitorShadow" x="-12%" y="-10%" width="124%" height="128%">
+      <feDropShadow dx="0" dy="16" stdDeviation="16" flood-color="#000000" flood-opacity="0.34" />
+   </filter>
+   <filter id="tuxPopShadow" x="-28%" y="-20%" width="156%" height="150%">
+      <feDropShadow dx="0" dy="18" stdDeviation="16" flood-color="#020611" flood-opacity="0.78" />
+   </filter>
+   <filter id="partDepth" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="6" stdDeviation="5" flood-color="#040812" flood-opacity="0.62" />
+   </filter>
+   <filter id="ledGlow" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="3" result="blur" />
+      <feMerge>
+         <feMergeNode in="blur" />
+         <feMergeNode in="SourceGraphic" />
+      </feMerge>
+   </filter>
+   <clipPath id="screenClip">
+      <rect x="96" y="136" width="832" height="516" rx="22" />
+   </clipPath>
+   <mask id="cutoutMask" maskUnits="userSpaceOnUse" maskContentUnits="userSpaceOnUse">
+      <rect x="0" y="0" width="1024" height="1024" fill="#ffffff" />
+      <path d="
+         M477,874
+         A16,24 0 1 1 547,874
+         A16,24 0 1 1 477,874
+         Z" fill="#000000" />
+   </mask>
+</defs>
+
+<g filter="url(#monitorShadow)">
+   <polygon points="464,744 560,744 622,894 402,894" fill="url(#standNeck)" mask="url(#cutoutMask)" />
+
+   <!-- Monitor stand base -->
+   <rect x="312" y="886" width="400" height="26" rx="5" fill="url(#standFoot)" />
+   <line x1="326" y1="888" x2="698" y2="888" stroke="#ffffff" stroke-width="0.5" stroke-linecap="round" opacity="0.75" />
+
+   <!-- Display panel body -->
+   <rect x="64" y="104" width="896" height="640" rx="44" fill="url(#aluminumBody)" />
+   <path d="
+      M64,664
+      L960,664
+      L960,700
+      C960,724.3 940.3,744 916,744
+      L108,744
+      C83.7,744 64,724.3 64,700
+      Z" fill="url(#aluminumBody)" />
+   <line x1="64" y1="664" x2="960" y2="664" stroke="#ffffff" stroke-width="1.5" opacity="0.55" />
+
+   <rect x="64" y="104" width="896" height="640" rx="44" fill="none" stroke="#8c95a4" stroke-opacity="0.45" stroke-width="2" />
+
+   <g clip-path="url(#screenClip)">
+      <!-- Backlit screen -->
+      <rect x="96" y="136" width="832" height="516" fill="url(#screenGrad)" />
+      <ellipse cx="512" cy="396" rx="355" ry="228" fill="url(#screenBacklight)" />
+
+      <!-- Command prompt -->
+      <polyline points="146,188 168,204 146,220" fill="none" stroke="#00ff00" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+      <line x1="184" y1="222" x2="218" y2="222" stroke="#00ff00" stroke-width="7" stroke-linecap="round" />
+
+      <g filter="url(#tuxPopShadow)">
+         <!-- Penguin body -->
+         <path d="
+            M512,222
+            C456,222 426,266 426,322
+            C426,364 408,408 408,462
+            C408,532 452,574 512,574
+            C572,574 616,532 616,462
+            C616,408 598,364 598,322
+            C598,266 568,222 512,222
+            Z" fill="url(#tuxBody)" />
+         <path d="
+            M512,225
+            C457,227 429,269 429,322
+            C429,364 411,408 411,462
+            C411,512 432,540 464,558" fill="none" stroke="url(#tuxRimLeft)" stroke-width="5.5" />
+         <path d="
+            M512,225
+            C567,227 595,269 595,322
+            C595,364 613,408 613,462
+            C613,512 592,540 560,558" fill="none" stroke="url(#tuxRimRight)" stroke-width="5.5" />
+         <path d="
+            M512,346
+            C466,346 438,393 438,458
+            C438,512 470,554 512,554
+            C554,554 586,512 586,458
+            C586,393 558,346 512,346
+            Z" fill="url(#tuxBelly)" stroke="#1e293b" stroke-width="3" />
+         <path d="
+            M472,376
+            C460,403 456,438 460,474" fill="none" stroke="#ffffff" stroke-width="6" stroke-linecap="round" opacity="0.8" />
+
+         <!-- Penguin eyes -->
+         <ellipse cx="484" cy="292" rx="19" ry="24" fill="#ffffff" />
+         <ellipse cx="540" cy="292" rx="19" ry="24" fill="#ffffff" />
+         <circle cx="488" cy="294" r="10" fill="#090d16" />
+         <circle cx="535" cy="294" r="10" fill="#090d16" />
+         <circle cx="490" cy="294" r="4" fill="#ffffff" />
+         <circle cx="533" cy="294" r="4" fill="#ffffff" />
+
+         <g filter="url(#partDepth)">
+            <!-- Penguin flippers -->
+            <path d="
+               M432,346
+               C378,374 350,434 366,482
+               C374,506 402,502 418,474
+               C432,446 442,404 446,368
+               Z" fill="url(#tuxFlipper)" />
+            <path d="
+               M429,351
+               C383,377 357,433 371,477" fill="none" stroke="#d0e2ee" stroke-width="2.5" stroke-linecap="round" opacity="0.72" />
+            <path d="
+               M592,346
+               C646,374 674,434 658,482
+               C650,506 622,502 606,474
+               C592,446 582,404 578,368
+               Z" fill="url(#tuxFlipper)" />
+            <path d="
+               M595,351
+               C641,377 667,433 653,477" fill="none" stroke="#d0e2ee" stroke-width="2.5" stroke-linecap="round" opacity="0.68" />
+            <!-- Penguin beak -->
+            <path d="
+               M474,326
+               Q512,312 550,326
+               Q543,356 512,362
+               Q481,356 474,326
+               Z" fill="url(#tuxOrange)" stroke="#7c2d12" stroke-width="2.5" />
+            <path d="
+               M480,331
+               Q512,345 544,331" fill="none" stroke="#7c2d12" stroke-width="3.5" stroke-linecap="round" opacity="0.65" />
+            <!-- Left foot -->
+            <path d="
+               M414,566
+               C414,543 454,537 484,551
+               C500,559 500,585 476,589
+               L426,589
+               C414,589 414,579 414,566
+               Z" fill="url(#tuxOrange)" stroke="#7c2d12" stroke-width="2.5" />
+            <line x1="425" y1="553" x2="473" y2="553" stroke="#fffbeb" stroke-width="3" stroke-linecap="round" opacity="0.8" />
+            <!-- Right foot -->
+            <path d="
+               M610,566
+               C610,543 570,537 540,551
+               C524,559 524,585 548,589
+               L598,589
+               C610,589 610,579 610,566
+               Z" fill="url(#tuxOrange)" stroke="#7c2d12" stroke-width="2.5" />
+            <line x1="599" y1="553" x2="551" y2="553" stroke="#fffbeb" stroke-width="3" stroke-linecap="round" opacity="0.8" />
+         </g>
+      </g>
+      <polygon points="96,136 560,136 340,652 96,652" fill="url(#screenGlare)" />
+   </g>
+
+   <!-- Morse code "A" lights -->
+   <g filter="url(#ledGlow)">
+      <circle cx="850" cy="704" r="7" fill="#22c55e" />
+      <rect x="875" y="697" width="50" height="14" fill="#22c55e" rx="7" stroke-linecap="round" stroke-linejoin="round" />
+   </g>
+</g>
+
+</svg>
