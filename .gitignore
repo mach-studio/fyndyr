@@ -1,0 +1,39 @@
+# Rust / Cargo
+debug
+target
+**/*.rs.bk
+# Cargo.lock
+
+# Build artifacts
+*.o
+*.so
+*.dylib
+*.dll
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.zip
+
+# AUR / Packaging
+/pkg/
+*.pkg.tar*
+*.pkg.tar.*zst
+*.tar.gz
+*.tar.xz
+
+# Debug / Log files
+*.log
+debug/
+
+# Temporary files
+*.tmp
+*.bak
+
+# Environment / Secrets
+.env
+*.key

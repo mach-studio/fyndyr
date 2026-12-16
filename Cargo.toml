@@ -1,0 +1,85 @@
+[package]
+name = "fyndyr"
+version = "0.1.0"
+edition = "2021"
+description = "A Finder-style file manager for Linux and macOS, with SFTP"
+# Fyndyr is MIT; the bundled Inter font is OFL-1.1 (assets/fonts/Inter-OFL.txt)
+# and Symbols Nerd Font MIT (assets/fonts/SymbolsNerdFont-LICENSE.txt)
+license = "MIT AND OFL-1.1"
+# TODO: the public repository, once there is one
+# repository = "https://github.com/mach-studio/fyndyr"
+readme = "README.md"
+# iced master's own minimum
+rust-version = "1.93"
+publish = false
+
+[dependencies]
+# iced = { version = "0.15-dev", features = ["sipper", "advanced", "image"] }
+iced = { git = "https://github.com/iced-rs/iced", rev = "1778a675d3183f40c2e7cc2ab3234fe03cdba734", features = [
+    "advanced",
+    "image",
+    "sipper",
+    "svg",
+] }
+rusqlite = "0.43"
+sysinfo = "0.40"
+mdns-sd = "0.22"
+futures = "0.3"
+# Deflate for Compress (zip); already built for PNG images, via `image`
+flate2 = "1"
+ssh2 = "0.9"
+open = "5.4"
+chrono = "0.4"
+trash = "5.4"
+image = { version = "0.25", default-features = false, features = [
+    "png",
+    "jpeg",
+] }
+dirs = "7.0"
+serde = { version = "1.0", features = ["derive"] }
+toml = "1.2"
+uuid = { version = "1.29", features = ["v4"] }
+# Wipe passwords from memory once they're no longer needed
+zeroize = "1"
+
+# Search (ripgrep libraries)
+ignore = "0.4"
+grep-searcher = "0.1"
+grep-regex = "0.1"
+
+# Logging
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter", "fmt"] }
+
+[target.'cfg(target_os = "macos")'.dependencies]
+openssl = { version = "0.10", features = ["vendored"] }
+
+[target.'cfg(not(target_os = "macos"))'.dependencies]
+openssl = { version = "0.10" }
+
+# Renaming without replacing (renameat2, renamex_np)
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"
+
+# Testing
+[dev-dependencies]
+iced_runtime = { git = "https://github.com/iced-rs/iced", rev = "1778a675d3183f40c2e7cc2ab3234fe03cdba734" }
+tempfile = "3"
+
+# Lint everything
+[lints.rust]
+dead_code = "warn"
+unreachable_pub = "warn"
+
+# House rules from the Google Rust style review; unwrap_used is set in
+# src/lib.rs and src/main.rs so it covers the app but not the tests.
+[lints.clippy]
+undocumented_unsafe_blocks = "warn"
+redundant_clone = "warn"
+implicit_clone = "warn"
+manual_let_else = "warn"
+wildcard_imports = "warn"
+
+# This should load SVG files about 10X faster
+[profile.dev.package."*"]
+opt-level = 2
